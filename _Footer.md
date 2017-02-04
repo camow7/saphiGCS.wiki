@@ -1,1 +1,1 @@
-![SAPHI Logo](http://saphi.com.au/wp-content/uploads/2017/01/SAPHI_transparent.png | width=100)
+![SAPHI Logo](http://saphi.com.au/wp-content/uploads/2017/01/SAPHI_transparent.png)
